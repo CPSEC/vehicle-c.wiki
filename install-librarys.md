@@ -50,7 +50,7 @@ cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local/opencv-3.4.
 make -j2 # runs 2 jobs in parallel
 sudo make install
 
-# add this line to ~/.bashrc
+# add following 2 lines to ~/.bashrc
 export PKG_CONFIG_PATH=/usr/local/opencv-3.4.0/lib/pkgconfig
 export LD_LIBRARY_PATH=/usr/local/opencv-3.4.0/lib
 
