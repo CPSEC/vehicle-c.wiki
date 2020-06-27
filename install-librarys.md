@@ -68,5 +68,5 @@ sudo apt-get install libprotobuf-dev libprotobuf-c0-dev protobuf-c-compiler prot
 tar -xzf criu-3.14.tar.gz
 cd criu-3.14
 sudo make
-sudo makeinstall
+sudo make install
 ```
