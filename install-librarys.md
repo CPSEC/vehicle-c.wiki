@@ -60,3 +60,13 @@ source ~./bashrc
 pkg-config --modversion opencv
 ```
 
+# CRIU
+https://criu.org/Main_Page
+https://github.com/checkpoint-restore/criu
+```bash
+sudo apt-get install libprotobuf-dev libprotobuf-c0-dev protobuf-c-compiler protobuf-compiler python-protobuf
+tar -xzf criu-3.14.tar.gz
+cd criu-3.14
+sudo make
+sudo makeinstall
+```
