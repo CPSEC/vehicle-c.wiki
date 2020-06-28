@@ -46,7 +46,7 @@ unzip opencv.3.4.0.zip
 cd opencv-3.4.0
 mkdir build
 cd build
-cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local/opencv-3.4.0
+cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local/opencv-3.4.0 ..
 make -j2 # runs 2 jobs in parallel
 sudo make install
 
