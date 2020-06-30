@@ -69,4 +69,12 @@ tar -xzf criu-3.14.tar.gz
 cd criu-3.14
 sudo make
 sudo make install
+
+# may meet problems
+sudo apt-get install -y nftables
+sudo apt-get install -y libnftables-dev
+sudo apt-get install -y libprotobuf-c-dev
+sudo apt-get install -y libnet-dev
+sudo apt-get install -y libcap-dev
+sudo apt-get install -y asciidoc
 ```
